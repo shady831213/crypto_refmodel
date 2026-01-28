@@ -1,0 +1,38 @@
+[package]
+name = "crypto_refmodel"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[lib]
+name = "crypto_refmodel"
+crate-type = ["staticlib", "cdylib", "rlib",]
+
+[dependencies]
+array-init = "2.0"
+aes-gcm = {path = "aes-gcm"}
+snow3g = {path = "snow3g"}
+cmac = {path = "cmac"}
+zuc = {path = "zuc"}
+ccm = "0.5.0"
+aes = "0.8.2"
+tracing = "0.1"
+tracing-subscriber = {version = "0.3", features = ["env-filter", "fmt"]}
+cbc = {version = "0.1.2", features=["std", "block-padding"]}
+cfb-mode = "0.8.2"
+ctr = "0.9.2"
+ofb = "0.6.1"
+hmac = "0.12.1"
+sha1 = "0.10.5"
+sha2 = "0.10.6"
+sm3 = "0.4.2"
+sm4 = "0.5.1"
+
+[dev-dependencies]
+test-log = {version = "0.2.11", default-features = false, features=["trace"]}
+hex-literal = "0.3"
+
+
+[profile.release]
+lto = true

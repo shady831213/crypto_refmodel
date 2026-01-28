@@ -1,0 +1,50 @@
+[dependencies.cipher]
+version = "0.4.2"
+
+[dependencies.dbl]
+version = "0.3"
+
+[dependencies.digest]
+features = ["mac"]
+version = "0.10.3"
+[dev-dependencies.aes]
+version = "0.8"
+
+[dev-dependencies.des]
+version = "0.8"
+
+[dev-dependencies.digest]
+features = ["dev"]
+version = "0.10.3"
+
+[dev-dependencies.hex-literal]
+version = "0.3"
+
+[dev-dependencies.kuznyechik]
+version = "0.8"
+
+[dev-dependencies.magma]
+version = "0.8"
+
+[features]
+std = ["digest/std"]
+zeroize = ["cipher/zeroize"]
+
+[package]
+authors = ["RustCrypto Developers"]
+categories = ["cryptography", "no-std"]
+description = "Generic implementation of Cipher-based Message Authentication Code"
+documentation = "https://docs.rs/cmac"
+edition = "2021"
+exclude = ["tests/cavp_large.rs", "tests/data/cavp_aes128_large.blb"]
+keywords = ["crypto", "mac", "cmac", "omac"]
+license = "MIT OR Apache-2.0"
+name = "cmac"
+readme = "README.md"
+repository = "https://github.com/RustCrypto/MACs"
+resolver = "1"
+rust-version = "1.56"
+version = "0.7.2"
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]

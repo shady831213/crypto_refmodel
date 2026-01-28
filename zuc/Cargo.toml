@@ -1,0 +1,12 @@
+[package]
+name = "zuc"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+cipher = "0.4"
+rcrypto = "0.2.0"
+digest = "0.10.7"
+
+[dev-dependencies]
+hex-literal = "0.3"
