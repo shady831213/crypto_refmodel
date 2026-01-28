@@ -1,3 +1,11 @@
+# supported algms
+- aes, aes-gcm, aes-ccm, aes-cbc, aes-cfb, aes-crt, aes-ofb, aes-ecb
+- sm4, sm4-gcm, sm4-ccm, sm4-cbc, sm4-cfb, sm4-crt, sm4-ofb, sm4-ecb
+- hmac-sha1, hmac-sha224, hmacc-sha256, hmac-sha384, hmac-sha256, hmac-sm3
+- zuc
+- snow3g
+- 
+
 # Compile and use dpi
 
 ```sh
